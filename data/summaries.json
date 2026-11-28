@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-28T23:54:24+09:00",
+  "updated_at": "2026-11-29T08:11:45+09:00",
   "items": [
+    {
+      "video_id": "W3SW67r-qgk",
+      "url": "https://www.youtube.com/watch?v=W3SW67r-qgk",
+      "title": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices",
+      "channel": "CNBC",
+      "published_at": "2026-11-28T15:00:11+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/W3SW67r-qgk/hqdefault.jpg",
+      "channel_id": "UCvJJ_dzjViJCoLf5uKUTwoA",
+      "summary": "AIデータセンターの建設ブームが、アメリカの建設業界や労働市場、住宅市場に大きな変革と課題をもたらしている。\n・テキサス州アビリーンなどのAIデータセンター建設現場では、高待遇を求めて住宅建設等の他産業から労働者が流出し、深刻な人手不足が発生している。\n・建設業界の人手不足や資材の高騰により、住宅の建設期間が長期化し、家賃や住宅価格が高騰する「サーキュラー・プロブレム」が起きている。\n・メタなどのAI企業は、建設労働者を確保するため数百万ドル規模の訓練プログラム（アメリカン・ワークフォース・アカデミー等）に投資している。\n・データセンターの急速な拡大に対する住民の反発などの政治的リスクも指摘されており、今後の動向が注目されている。",
+      "status": "ok",
+      "summarized_at": "2026-11-29T08:11:45+09:00",
+      "retry_count": 0
+    },
     {
       "video_id": "f3PFtS1crFA",
       "url": "https://www.youtube.com/watch?v=f3PFtS1crFA",
