@@ -35,6 +35,8 @@
     "name": "Bloomberg Originals"
   },
   {
-    "handle": "@markets"
+    "handle": "@markets",
+    "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+    "name": "Bloomberg Television"
   }
 ]
