@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T03:01:00+09:00",
+  "updated_at": "2026-12-01T17:23:21+09:00",
   "items": [
+    {
+      "video_id": "AH9Q91Vue3c",
+      "url": "https://www.youtube.com/watch?v=AH9Q91Vue3c",
+      "title": "米国利上げへ！それでも株価は上昇？！花子の毎日米国株ライブ今夜23時半から！",
+      "channel": "高校生でも分かる米国株",
+      "published_at": "2026-12-01T07:25:16+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/AH9Q91Vue3c/hqdefault.jpg",
+      "channel_id": "UCRwOeApFFyIoyEulSOmONBw",
+      "summary": "",
+      "status": "failed",
+      "summarized_at": null,
+      "retry_count": 1
+    },
     {
       "video_id": "ISxRZhiCiDM",
       "url": "https://www.youtube.com/watch?v=ISxRZhiCiDM",
@@ -61,9 +74,9 @@
       "published_at": "2026-11-30T08:17:41+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/aICA-sYIOKY/hqdefault.jpg",
       "channel_id": "UCax09PmcRoY1R8mfJFBfv0g",
-      "summary": "",
-      "status": "failed",
-      "summarized_at": null,
+      "summary": "外資系医薬品やAI・半導体関連の買いを背景に日経平均は高値を更新し、アナリスト江口氏が決算説明会等をもとに注目医薬品銘柄を解説した。\n・大塚ホールディングスは、最高値を更新し業績も好調で、主力品のロイヤリティ収入やIGA腎症などの新薬が期待される。\n・中外製薬は、業績・主力品ともに好調で、特に「ヘムライブラ」をはじめとする好利益率の製品が強み。\n・塩野義製薬は、売上減少や株価の下落があったものの、海外M&Aの成功や開発品の将来性に注目が集まっている。\n・大阪ソーダやデクセリアルズは、一時的な増減やスマホ向け部品の停滞があるものの、中長期的な見通しにポジティブな変わりはない。",
+      "status": "ok",
+      "summarized_at": "2026-12-01T17:23:21+09:00",
       "retry_count": 0
     },
     {
