@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:46:09+09:00",
+  "updated_at": "2026-12-06T14:14:54+09:00",
   "items": [
     {
       "video_id": "ooXubZWKivI",
@@ -54,6 +54,45 @@
       "retry_count": 0
     },
     {
+      "video_id": "oCwmgSw3F5Y",
+      "url": "https://www.youtube.com/watch?v=oCwmgSw3F5Y",
+      "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-05T15:53:47+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/oCwmgSw3F5Y/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "最高裁がフロリダ州での銃殺刑を認めたことや、AR-15などの銃規制に関する裁判の動向を解説している。\n・最高裁は、テキサス州のミリタリーベースで13人を殺害したナダル・ハッサン受刑者に対する銃殺刑の執行を認めた。\n・AR-15などのアサルトライフル（半自動小銃）の規制については、合衆国憲法修正第2号との関係や、2008年の最高裁判決が焦点となっている。\n・ソトマイヨール判事は、AR-15が大量殺人の銃撃で多く使われていると指摘した。\n・来週には、トランプ前政権による第三国への移民送還に関する裁判が予定されており、通知の期間や人権侵害の観点が争点となる。",
+      "status": "ok",
+      "summarized_at": "2026-12-06T14:10:34+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "X6vwVvXT59I",
+      "url": "https://www.youtube.com/watch?v=X6vwVvXT59I",
+      "title": "eBay Bets on Gen Z and the Resale Market",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-05T15:48:46+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/X6vwVvXT59I/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "eBayのCEOであるジェイミー・イアノン氏が、リユース（再販）市場の拡大やZ世代の動向、AI活用について語っている。\n・eBayのリユース市場はグローバルで47%の人が月1回利用し、特にZ世代の利用率が高い。\n・eBayはAIを活用して出品される商品の偽物や不正取引を防ぎ、購入者の信頼性を高めている。\n・eBay Liveなどのライブコマースが急成長しており、ファッションカテゴリーも大きく伸びている。\n・新卒採用においてAIネイティブ世代を積極的に採用し、新しい視点やアイデアを取り入れている。",
+      "status": "ok",
+      "summarized_at": "2026-12-06T14:11:40+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "tk-fDVnKuEY",
+      "url": "https://www.youtube.com/watch?v=tk-fDVnKuEY",
+      "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-05T15:09:05+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/tk-fDVnKuEY/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "- トランプ政権の外交政策と、ウクライナ戦争や中国との関係について専門家が議論している。\n- 元EU大使のゴードン・ソンドランド氏は、NVIDIAの対中半導体輸出やロシアとの関係について語った。\n- 元NATO大使のジュリアン・スミス氏は、ロシアによるNATO領空への挑発や、ウクライナへの支援の重要性を指摘した。\n- 米国と欧州が連携してロシアに対抗し、ウクライナの安全保障を維持する必要性が強調された。",
+      "status": "ok",
+      "summarized_at": "2026-12-06T14:13:43+09:00",
+      "retry_count": 0
+    },
+    {
       "video_id": "TGFUb6w1hCo",
       "url": "https://www.youtube.com/watch?v=TGFUb6w1hCo",
       "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
@@ -64,6 +103,19 @@
       "summary": "",
       "status": "failed",
       "summarized_at": null,
+      "retry_count": 0
+    },
+    {
+      "video_id": "pvEMkhEQAEo",
+      "url": "https://www.youtube.com/watch?v=pvEMkhEQAEo",
+      "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-05T15:00:08+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/pvEMkhEQAEo/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "シンガポールの政府系ファンドGICのCEOであるChow Kiat Lim氏と、ブリッジウォーター・アソシエイツの元チーフ投資ストラテジストであるRebecca Patterson氏に、長期投資の重要性とAIやインフラ分野への投資についてインタビューしている。\n・GICは1981年の設立以来グローバルな投資を行っており、約半分の資産を米国に、残りをアジア太平洋や欧州・中東・アフリカに分散投資している\n・AI分野においては、変革をもたらす技術としてサプライチェーン全体（半導体やインフラ等）に注目し、長期的な視点で慎重かつ段階的な投資を行っている\n・ジェネシー＆ワイオミングのようなインフラ資産や工業分野の企業に投資するなど、予測可能性やキャッシュフローを重視した堅実な運用も並行して行っている\n・長期的投資は短期的な市場の変動にとらわれず、経済成長やインフレ、テクノロジーの進歩といったファンダメンタルズ（基礎的条件）を重視して行われるべきである",
+      "status": "ok",
+      "summarized_at": "2026-12-06T14:14:54+09:00",
       "retry_count": 0
     },
     {
@@ -385,32 +437,6 @@
       "channel": "朝倉慶のASK1",
       "published_at": "2026-12-04T06:30:19+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/cv2UB3IIOVQ/hqdefault.jpg",
-      "channel_id": "UCax09PmcRoY1R8mfJFBfv0g",
-      "summary": "",
-      "status": "failed",
-      "summarized_at": null,
-      "retry_count": 0
-    },
-    {
-      "video_id": "cYgLyMNVgPQ",
-      "url": "https://www.youtube.com/watch?v=cYgLyMNVgPQ",
-      "title": "2027年12月4日 相場の流れは変わった！ 注目 来週のメジャーSQ【朝倉慶の株式投資・株式相場解説】",
-      "channel": "朝倉慶のASK1",
-      "published_at": "2026-12-04T03:07:39+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/cYgLyMNVgPQ/hqdefault.jpg",
-      "channel_id": "UCax09PmcRoY1R8mfJFBfv0g",
-      "summary": "",
-      "status": "failed",
-      "summarized_at": null,
-      "retry_count": 0
-    },
-    {
-      "video_id": "FUkgMgWSUhk",
-      "url": "https://www.youtube.com/watch?v=FUkgMgWSUhk",
-      "title": "Part18 株はもう下がらない！【後編】｜2025年11月15日開催ASAKUKRA経済セミナー「株はもう下がらない！」ハイライト#朝倉慶#投資#株式#資産運用",
-      "channel": "朝倉慶のASK1",
-      "published_at": "2026-12-04T01:01:20+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/FUkgMgWSUhk/hqdefault.jpg",
       "channel_id": "UCax09PmcRoY1R8mfJFBfv0g",
       "summary": "",
       "status": "failed",
@@ -2574,32 +2600,6 @@
       "status": "ok",
       "summarized_at": "2026-10-30T21:08:02+09:00",
       "retry_count": 0
-    },
-    {
-      "video_id": "oi-gBKEJYb0",
-      "url": "https://www.youtube.com/watch?v=oi-gBKEJYb0",
-      "title": "1615回　日銀が謎の基調物価２％を主張！どうしても利上げしたいのか！",
-      "channel": "髙橋洋一チャンネル",
-      "published_at": "2026-10-30T09:00:23+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/oi-gBKEJYb0/hqdefault.jpg",
-      "channel_id": "UCECfnRv8lSbn90zCAJWC7cg",
-      "summary": "ご提示いただいたYouTube動画の要約は以下の通りです。\n\n日本銀行の利上げ到達点「2％」予測増加に対し、インフレ目標や経済学的な利下げ・利上げへの理解の誤りを指摘する動画。\n・日経新聞等で増加している日銀の利上げ到達点「2％」予想は、インフレ目標に対する誤解に基づいている。\n・経済学では、インフレ率2％以上4％未満程度が雇用や社会的コストの観点から最適とされる。\n・日本のメディアや日銀は「2％ぴったり」と捉えがちで、少し超えただけで過度に引き締めを行う点が問題である。\n・インフレやデフレの弊害、賃金や価格の硬直性を考慮すると、利上げは慎重かつ現実的な判断が求められる。",
-      "status": "ok",
-      "summarized_at": "2026-10-30T21:09:01+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "sCU70YICAvI",
-      "url": "https://www.youtube.com/watch?v=sCU70YICAvI",
-      "title": "インテル暴落！インテル、コインベース、アマゾン、サンディスク決算解説します！スナック花子ハロウィンスペシャル今夜２２時半から！",
-      "channel": "高校生でも分かる米国株",
-      "published_at": "2026-10-30T08:06:01+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/sCU70YICAvI/hqdefault.jpg",
-      "channel_id": "UCRwOeApFFyIoyEulSOmONBw",
-      "summary": "インテル決算後の株価急落をきっかけに、米市場の現状や主要銘柄の業績、株価との向き合い方を解説している。\n・インテル株は四半期決算発表後の時間外取引で約25%下落したが、売上高や営業利益自体は前年同期比で増加している。\n・AWS（アマゾン・ウェブ・サービス）の成長やAI関連投資が好調な一方で、ハイテク株全体の巨額のAI投資とキャッシュ流出への懸念が株価の重荷となっている。\n・日本の金融政策や日銀によるETF（上場投資信託）売却の影響も視野に入れつつ、日米株式市場の動向を分析している。\n・投資においては、株価の短期的な乱高下に惑わされず、長期的な視点や自身の許容範囲に応じたポートフォリオ管理が重要であると説いている。",
-      "status": "ok",
-      "summarized_at": "2026-10-31T06:52:47+09:00",
-      "retry_count": 1
     }
   ]
 }
