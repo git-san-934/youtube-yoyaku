@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-17T01:37:09+09:00",
+  "updated_at": "2026-12-17T08:44:19+09:00",
   "items": [
+    {
+      "video_id": "IjIgmAbAdvg",
+      "url": "https://www.youtube.com/watch?v=IjIgmAbAdvg",
+      "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-16T23:08:52+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/IjIgmAbAdvg/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "米国株式市場は主要指数が揃って上昇し、ハイテク株が市場を牽引する展開となった。\n・S&P 500などの主要指数が上昇し、ハイテク株や半導体関連の好調が相場を押し上げた。\n・マイクロンのような半導体企業がアップルとのパートナーシップ拡張や好決算への期待から買われた。\n・シュテランティスは販売不振や支払い遅延などの影響で大きく下落した。\n・AI関連の成長期待は継続する一方、金利動向や地政学的リスクに対する警戒感も示された。",
+      "status": "ok",
+      "summarized_at": "2026-12-17T08:41:35+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "iE56ToVOlj4",
+      "url": "https://www.youtube.com/watch?v=iE56ToVOlj4",
+      "title": "Trump Unveils Trade, Defense Deals at G20 Summit in Florida",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-16T23:03:19+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/iE56ToVOlj4/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "2026年12月14日にマイアミで開催されたG20サミットの様子と、ドナルド・トランプ大統領による貿易・防衛政策の進展を伝えるニュース。\n・米フロリダ州で開催されたG20サミットにおいて、トランプ米大統領が貿易・防衛に関する新協定を発表した。\n・ベトナムとの間で、ほぼ全米製輸出に対する関税を免除し、航空機や農産物の購入を含む貿易協定を結んだ。\n・インドとは500億ドル規模の貿易協定に署名した。\n・トルコがロシア製S-400防衛システムを排除することに合意し、米国のF-35戦闘機取得に向けたハードルが取り除かれた。",
+      "status": "ok",
+      "summarized_at": "2026-12-17T08:42:22+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "QAkI3MHDFLo",
+      "url": "https://www.youtube.com/watch?v=QAkI3MHDFLo",
+      "title": "Lutnick to Face Senate Panel on Nvidia; AI Buildout’s 2027 Outlook",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-16T22:24:43+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/QAkI3MHDFLo/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "ブルームバーグのビジネス番組『Bloomberg Businessweek Daily』の放送内容。\n・主要な株式市場の動向、地政学的リスクと原油価格、AI関連企業の動向などを専門家を交えて議論している\n・S&P 500やナスダックなどの主要株価指数は、テクノロジー関連株の主導で上昇傾向にある\n・サウジアラビアのオイルローディングは3週間ぶりの高水準に達するなど、エネルギー市場の動向が注目されている\n・AIの普及に伴い、企業におけるAIリーダーシップやガバナンスの重要性が議論されている",
+      "status": "ok",
+      "summarized_at": "2026-12-17T08:43:20+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "S3jYoRHCSpE",
+      "url": "https://www.youtube.com/watch?v=S3jYoRHCSpE",
+      "title": "Brink of $5T Year, $36B Cigarette Bid, 2027 Outlook",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-16T21:57:03+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/S3jYoRHCSpE/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "ブルームバーグの番組「Deals」で2026年のM&A市場やIPO（新規株式公開）の動向が特集された。\n・2026年のウォール街のディールメイキングは、テック業界の大型再編などを背景に4.9兆ドル規模に達した。\n・ゴールドマン・サックスがAnthropicやSpaceXなどの大型IPO（新規株式公開）を支援し、米国株式・株式連動型ディールで首位となった。\n・アストラゼネカが希少な肥満症治療薬を手掛けるリズム・ファインデュカティールズを112億ドルで買収することに合意した。\n・日産タバコとアルトリアが、帝国ブランズの英国買収に向けて360億ドル以上の買収提案を行っている。",
+      "status": "ok",
+      "summarized_at": "2026-12-17T08:44:19+09:00",
+      "retry_count": 0
+    },
     {
       "video_id": "EI2lBvonuvE",
       "url": "https://www.youtube.com/watch?v=EI2lBvonuvE",
@@ -2547,58 +2599,6 @@
       "summary": "Nvidiaの共同創業者兼CEOのジェンスン・フアン氏が同社の歴史や経営哲学について語るインタビュー。\n・27年前にNvidiaが上場した当時、3億ドル規模のホテルに初めてバトラー（執事）がついた。\n・創業者自身、当初からビジネスプランを持たず、現在も計画的なプランやゴールを設定していない。\n・「終わり（終着点）を目指しているわけではなく、旅そのものが目的地である」という姿勢を語っている。",
       "status": "ok",
       "summarized_at": "2026-11-16T07:21:27+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "_19PHik8_Jg",
-      "url": "https://www.youtube.com/watch?v=_19PHik8_Jg",
-      "title": "GTA 6's Billion-Dollar Hype Machine",
-      "channel": "CNBC",
-      "published_at": "2026-11-15T15:00:31+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/_19PHik8_Jg/hqdefault.jpg",
-      "channel_id": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "summary": "Grand Theft Auto VI（GTA6）の発売は、ゲーム業界や経済・ストリーミング市場に空前の大波及効果をもたらす歴史的イベントとして注目されている。\n・GTAシリーズは過去30年で475M（4億7,500万）本以上を売り上げた世界最大級のビデオゲームフランチャイズ。\n・GTA6は発売前の事前売上が10M（1,000万）単位に達し、初週の売上高が30億ドル規模に及ぶと予測されている。\n・1in3（3人に1人）のゲーマーが購入を予定しており、従業員が休暇を申請するなどの社会現象的な影響も指摘されている。\n・ネットフリックスで配信された映像が数日で3,110万回視聴されるなど、他業界を巻き込むマーケティングの成功事例となっている。",
-      "status": "ok",
-      "summarized_at": "2026-11-16T07:22:25+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "WV8Y0QVbQm4",
-      "url": "https://www.youtube.com/watch?v=WV8Y0QVbQm4",
-      "title": "なぜトランプはティム・クックを激推しするのか？エヌビディアの時期CEOにApple取締役会長が相応しいか解説",
-      "channel": "マイキーの非道徳な社会学",
-      "published_at": "2026-11-15T10:00:20+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/WV8Y0QVbQm4/hqdefault.jpg",
-      "channel_id": "UCgXl5H1V4Fq4q0_gJYXR3bw",
-      "summary": "NVIDIAの後継者問題と中国の脅威を経営学・半導体業界の構造から分析した。\n・ジェンスン・フアン会長の後継者候補としてティム・クック、イアン・バック、コレット・クレスの各氏が浮上しており、短期的な適性ではティム・クックが有利と見られる。\n・エヌビディア株価の下落や中間選挙での共和党敗北に伴うハイパースケーラーとの交渉難航など、中国市場における脅威の増大が浮き彫りとなっている。\n・米国との経済的結びつきが深いブロードコムやインテルなどの経営陣が、米中対立やサプライチェーンの再構築において重要な役割を果たしている。\n・ジェンスン・フアン会長の動向や台湾の半導体エコシステムとの関わりが、今後の半導体業界全体のパワーバランスを大きく左右する可能性がある。",
-      "status": "ok",
-      "summarized_at": "2026-11-15T22:15:39+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "mFb8E_RcbIQ",
-      "url": "https://www.youtube.com/watch?v=mFb8E_RcbIQ",
-      "title": "特別編　ゴジラが世界興行トップに！【1-4回はIMAX、5回目はMX4D】",
-      "channel": "髙橋洋一チャンネル",
-      "published_at": "2026-11-15T01:00:21+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/mFb8E_RcbIQ/hqdefault.jpg",
-      "channel_id": "UCECfnRv8lSbn90zCAJWC7cg",
-      "summary": "実写映画『ゴジラ-0.0』の記録的ヒットを経済的視点から解説\n・『ゴジラ-0.0』は公開初週に国内6日間で25億円、北米で50億円の興行収入を記録\n・日本の歴代興行収入1位は『劇場版「鬼滅の刃」無限列車編』で約1,190億円\n・ゴジラシリーズの世界興行収入1位はハリウッド版の『ゴジラvsコング 新たなる帝国』\n・『ゴジラ-0.0』は低コストでありながらVFX（視覚効果）技術が高く評価されている",
-      "status": "ok",
-      "summarized_at": "2026-11-15T22:16:30+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "cCJNV4JpsUs",
-      "url": "https://www.youtube.com/watch?v=cCJNV4JpsUs",
-      "title": "Why Alexis Ohanian Bet Big on Women’s Sports",
-      "channel": "Bloomberg Originals",
-      "published_at": "2026-11-14T21:00:10+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/cCJNV4JpsUs/hqdefault.jpg",
-      "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
-      "summary": "YouTube動画の要約は以下の通りです。\n\nRedditの共同創業者であるアレクシス・オハニアンが、スポーツ投資の将来性と女性スポーツの価値について自身の見解を語っています。\n・10年後には女性スポーツチームの所有による価値やRedditの株価上昇を上回る収益が期待できる\n・AIの台頭により映画や音楽などのエンターテインメントが脅かされる中、スポーツは「選手」に価値があるため支持される\n・NCAA（全米大学体育協会）が女性のウェイトルーム環境を軽視した問題において、SNSで批判の声を上げたと語っている\n・データに基づく市場動向から、カレッジバスケットボールなどの女性スポーツはインターネット上で大きな関心を集めていると指摘している",
-      "status": "ok",
-      "summarized_at": "2026-11-15T22:17:19+09:00",
       "retry_count": 0
     }
   ]
