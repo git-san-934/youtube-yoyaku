@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-19T02:17:26+09:00",
+  "updated_at": "2026-12-19T06:32:05+09:00",
   "items": [
+    {
+      "video_id": "1NeI4L1by30",
+      "url": "https://www.youtube.com/watch?v=1NeI4L1by30",
+      "title": "What It Takes to Mint Millionaire Entrepreneurs",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T21:18:50+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/1NeI4L1by30/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "ブルームバーグの番組で、アメリカの億万長者アントレプレナー（起業家）の誕生に関する調査について解説している。\n・起業の成功には事前の経験が重要で、早期に業界への露出を得ることが不可欠である\n・起業する典型的な年齢は40代であり、すぐにではなく数十年かかることもある\n・起業に失敗することはアメリカ社会において「基礎的な特質」であり、再挑戦の糧となる\n・起業家支援には、税制優遇よりも学生や若手へのメンターシップや環境づくりが重要である",
+      "status": "ok",
+      "summarized_at": "2026-12-19T06:29:03+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "NOQS4bcpZGE",
+      "url": "https://www.youtube.com/watch?v=NOQS4bcpZGE",
+      "title": "‘Don’t Get Shaken Out’ When Volatility Hits: Colas",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T20:49:37+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/NOQS4bcpZGE/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "Bloomberg Moneyの番組で、市場アナリストのニック・コラス氏が近年の株式市場の動向と投資戦略について解説した。\n・1928年以降、S&P500がフラットだった年の翌年は、1940年を除き平均25%上昇している。\n・AIブームに伴うバリュエーションの低下や規制リスクへの懸念から、ボラティリティ（価格変動性）が高まる可能性がある。\n・ビッグテック企業による配当の増加は経営陣の自信の表れであり、収益力を示すシグナルとして機能する。\n・米国のインフレや景気後退リスクが叫ばれる中、投資家が富と貯蓄を生み出す手段として株式市場の重要性が高まっている。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T06:30:23+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "UMe7ja2LafI",
+      "url": "https://www.youtube.com/watch?v=UMe7ja2LafI",
+      "title": "‘Cash Maxxers’ Chase Yields As Rates Rise",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T20:39:35+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/UMe7ja2LafI/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "富裕層が株式投資ではなく、高い利回りを求めて預金口座間を頻繁に移動させている現状について語られている。\n・富裕層が金利の高い普通預金や口座の乗り換えに奔走し、高い利回りを狙う「キャッシュマッカー（Cash Maxxers）」の動向が紹介されている。\n・元Bloomberg記者のサラ・フォスター氏によれば、人々は数百万円から時には数億円単位の現金を動かし、銀行のボーナスなども活用して高利回りを追求している。\n・高齢の預金者の中には、過去の金利水準と比較して現在の高金利を「栄光への帰還」と捉えている者もいる。\n・こうした行動はリスクを避けて手元の現金を最大化しようとする動きである一方、市場環境や金利変動によりその成果は複雑なものとなっている。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T06:31:15+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "XebApFUBM_w",
+      "url": "https://www.youtube.com/watch?v=XebApFUBM_w",
+      "title": "Have Trust, Don’t Freak Out: Shalett",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T20:25:43+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/XebApFUBM_w/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "モルガン・スタンレーのCIOであるリサ・シャレット氏が、個人投資家向けに長期投資の心構えや資産配分の戦略について語っている。\n・真の長期投資家とは、市場で売買（トレーディング）を繰り返さず、シンプルで分散された資産配分を理解している人である。\n・資産配分は、株式（成長重視）60%、固定利付資産（主に地方債など）20%、オルタナティブ投資20%の比率を目安にしている。\n・オルタナティブ投資にはビットコインは含まれず、金（ゴールド）やリート（不動産投資信託）、コモディティ、プライベート資産などを対象としている。\n・ポートフォリオのリバランスは年に1回（主に年末）行い、市場の変動に対してパニックにならず、長期の複利効果と資産配分の維持を信じることが重要である。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T06:32:05+09:00",
+      "retry_count": 0
+    },
     {
       "video_id": "uQ7dKIzwx2E",
       "url": "https://www.youtube.com/watch?v=uQ7dKIzwx2E",
@@ -2547,58 +2599,6 @@
       "summary": "ドラマ「エミリー、パリへ行く」の撮影現場の裏側と、クリエイターのダレン・スター氏へのインタビュー。\n・エミリー役のリリー・コリンズと、エミリーの上司役を務めるエミリー・チャンが、撮影セットの精巧さや最終シーンの撮影について語っている。\n・エミリー役のリリー・コリンズは、共演者アシュリー・パークとの感情的なシーンの撮影エピソードを振り返っている。\n・製作総指揮のダレン・スター氏は、予想外の大ヒットとなったことへの驚きを語っている。\n・ダレン・スター氏は、テレビの視聴スタイルの変化、特に一挙配信（ビンジウォッチング）が自身の作品作りや視聴者に与えた影響について言及している。",
       "status": "ok",
       "summarized_at": "2026-11-21T08:33:25+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "XQxPvJ7H98s",
-      "url": "https://www.youtube.com/watch?v=XQxPvJ7H98s",
-      "title": "How Cheap Clothing Got So Expensive",
-      "channel": "CNBC",
-      "published_at": "2026-11-20T15:00:11+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/XQxPvJ7H98s/hqdefault.jpg",
-      "channel_id": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "summary": "衣料品の価格高騰と品質低下（品質不況）の背景と、アパレルブランドの動向を解説する動画。\n・近年、アパレル製品でポリエステルなどの合成繊維の比率が高まり、低品質化しているにもかかわらず価格は上昇している\n・ファストファッションの台頭やコロナ禍後のサプライチェーン混乱、関税や戦争によるコスト増加が背景にある\n・品質を重視する消費者の意識変化に伴い、高品質な天然素材を扱うブランド（ラルフ・ローレンやQuinceなど）や高価格帯ブランドが支持を集めている\n・SheinやZaraなどの低価格・トレンド重視のブランドは価格改定やサプライチェーンの課題に直面している",
-      "status": "ok",
-      "summarized_at": "2026-11-21T08:34:22+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "MYoI5-9fqSY",
-      "url": "https://www.youtube.com/watch?v=MYoI5-9fqSY",
-      "title": "【アメリカ政府】遂に共和党が三つ巴の分裂状態に。副大統領のJ・D・ヴァンスが描く選挙大敗の犯人がこれ【マイキー佐野　民主党】",
-      "channel": "マイキーの非道徳な社会学",
-      "published_at": "2026-11-20T10:00:17+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/MYoI5-9fqSY/hqdefault.jpg",
-      "channel_id": "UCgXl5H1V4Fq4q0_gJYXR3bw",
-      "summary": "米副大統領の中間選挙後の動きと政治的戦略に関する解説動画。\n・共和党が敗北した中、JD・ヴァンス副大統領は「敗因は戦争である」と主張することで、党内の責任追及の主導権を握った\n・ヴァンスはイランとの無期限の戦争に批判的であり、親イスラエル・親ユダヤ系の共和党員からの反発を覚悟の上で関係構造の問題に焦点を当てた\n・トランプ政権内で戦争推進派と平和・早期解決派が対立しており、ヴァンスは国防長官などを牽制する立場にある\n・上院議長を務めるヴァンスは、民主党に議席を取られた議会で司会者としての役割も果たす試練に直面している",
-      "status": "ok",
-      "summarized_at": "2026-11-20T23:45:15+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "gwn9Uby7_yg",
-      "url": "https://www.youtube.com/watch?v=gwn9Uby7_yg",
-      "title": "1628回　実質GDP減は円安が原因ではない。データをよく見よ",
-      "channel": "髙橋洋一チャンネル",
-      "published_at": "2026-11-20T09:00:27+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/gwn9Uby7_yg/hqdefault.jpg",
-      "channel_id": "UCECfnRv8lSbn90zCAJWC7cg",
-      "summary": "動画の内容を要約したものは以下の通りです。\n\n2026年7〜9期の実質GDPが年率0.1%減となった要因や、高市政権に対するネット上の批判について解説している。\n・2026年7〜9期の国内総生産（GDP）速報値は前期比0.02%減、年率換算0.1%減となり、4四半期ぶりのマイナス成長となった。\n・個人消費の落ち込みが響き、日本の消費は「コロナ前」の水準を下回り、欧米との格差が広がっている。\n・高市政権発足からの為替（円/ドル）とGDPの推移データを比較すると、円安・円高の動きとGDPの増減が一致する傾向が見られる。\n・金利の引き上げや住宅ローンの返済負担増などが景気に影響を与えている。",
-      "status": "ok",
-      "summarized_at": "2026-11-22T07:41:16+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "C4-e_p8SRZo",
-      "url": "https://www.youtube.com/watch?v=C4-e_p8SRZo",
-      "title": "How China’s Export Machine Is Beating Tariffs",
-      "channel": "Bloomberg Originals",
-      "published_at": "2026-11-20T09:00:02+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/C4-e_p8SRZo/hqdefault.jpg",
-      "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
-      "summary": "中国の輸出額は巨額の貿易黒字を記録し、世界市場で存在感を高めている。\n・中国の輸出額は2026年に4兆ドルを超える見通しで、過去最高を更新している\n・輸出の主力は従来の家具・衣料・家電から、EV・リチウムイオン電池・ソーラーパネルの「新3種」へ移行した\n・アメリカや欧州連合（EU）は関税などで中国の輸出に歯止めをかけようとしているが、中国は輸出先を東南アジアやアフリカ等へ多角化させている\n・米国の対中関税政策や国内の不動産危機といった課題もあるが、中国は政府の支援や高度な製造業の強みを背景に、世界最大の輸出大国の地位を維持している",
-      "status": "ok",
-      "summarized_at": "2026-11-22T07:42:07+09:00",
       "retry_count": 0
     }
   ]
