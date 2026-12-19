@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-19T06:32:05+09:00",
+  "updated_at": "2026-12-19T12:28:25+09:00",
   "items": [
+    {
+      "video_id": "JH0kWCnU9WA",
+      "url": "https://www.youtube.com/watch?v=JH0kWCnU9WA",
+      "title": "12/19LIVE！河野太郞と世界一ホワイトハッカー出演【安保三文書･自衛隊･G20･ハッキング】",
+      "channel": "髙橋洋一チャンネル",
+      "published_at": "2026-12-19T02:44:55+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/JH0kWCnU9WA/hqdefault.jpg",
+      "channel_id": "UCECfnRv8lSbn90zCAJWC7cg",
+      "summary": "",
+      "status": "failed",
+      "summarized_at": null,
+      "retry_count": 1
+    },
+    {
+      "video_id": "-QY4C1Zi0l4",
+      "url": "https://www.youtube.com/watch?v=-QY4C1Zi0l4",
+      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-19T00:04:59+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/-QY4C1Zi0l4/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "この動画は、アメリカ経済や外交政策、都市の再生、中国の消費動向、AIブームの功罪など、資本主義を取り巻く多角的なテーマを報じている。\n・米国の対外政策やG20でのトランプ大統領の姿勢、ウクライナ支援を巡る議会の動向について専門家が分析している。\n・かつての「オイルの首都」タルサやセントルイスなど、米中西部の中堅都市が官民連携やフィランソロピー（慈善活動）により都市再生や地域活性化に挑む様子を取り上げている。\n・中国発のミルクティーブランド「Heytea（喜茶）」の米国進出や、中国国内の消費低迷（ネーイチュアン＝内巻）がグローバル市場に与える影響を検証している。\n・AI分野における巨額の投資ブームと、NVIDIAを巡るスキャンダルや雇用の行方、バブルの可能性について有識者が議論している。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T12:26:31+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "gUXvIsatEe0",
+      "url": "https://www.youtube.com/watch?v=gUXvIsatEe0",
+      "title": "Senate Prepares to Work Through Weekend",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T23:35:57+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/gUXvIsatEe0/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "米国議会が国防権限法案（NDAA）の成立を目指して週末も審議を続ける中、半導体輸出規制やAIのセキュリティ問題などを巡り与野党間で協議が行われている。\n・米上院は週末も作業を続け、年間国防権限法案（NDAA）や大統領指行人事を巡る審議を行う予定である。\n・トランプ前大統領はキューバに関して今後2年以内に劇的な展開が起きる可能性があるとの見解を示した。\n・マイクロン・テクノロジーの低調な売上見通し等を受け半導体株の一部に売りが出た一方、主要株価指数はAI関連の期待感から買われ3日続伸した。\n・米国商務省は安全保障上の懸念からメガスピードのインドネシア部門を含む47団体を貿易ブラックリスト（Entity List）に追加した。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T12:27:33+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "oh7q4rL2IlA",
+      "url": "https://www.youtube.com/watch?v=oh7q4rL2IlA",
+      "title": "Affordability, AI and What’s Next for Sen. Jim Justice",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T23:35:28+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/oh7q4rL2IlA/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "政治家のジム・ジャスティス氏が、有権者への寄り添いや政治のあり方、AIやデータセンター開発などの課題について語っている。\n・有権者は生活苦に直面しており、政治家は謙虚さと思いやりを持って有権者の声に耳を傾けるべきである。\n・共和党・民主党の双方が歩み寄り、国民にとって何が最善かを考える必要がある。\n・AIやデータセンターの急増に伴い、電力・水などのインフラにかかる負荷や住民への影響には慎重な対策が不可欠である。\n・企業や技術の進化だけに任せるのではなく、議員が監視の目を光らせ、国民の生活や安全を守る姿勢が求められる。",
+      "status": "ok",
+      "summarized_at": "2026-12-19T12:28:25+09:00",
+      "retry_count": 0
+    },
+    {
+      "video_id": "Dz24BXW62SE",
+      "url": "https://www.youtube.com/watch?v=Dz24BXW62SE",
+      "title": "Esper Says China Is Getting Access to Advanced US Chips",
+      "channel": "Bloomberg Television",
+      "published_at": "2026-12-18T23:31:46+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/Dz24BXW62SE/hqdefault.jpg",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "summary": "",
+      "status": "failed",
+      "summarized_at": null,
+      "retry_count": 0
+    },
     {
       "video_id": "1NeI4L1by30",
       "url": "https://www.youtube.com/watch?v=1NeI4L1by30",
@@ -548,19 +613,6 @@
       "retry_count": 0
     },
     {
-      "video_id": "E1OEi-RhooI",
-      "url": "https://www.youtube.com/watch?v=E1OEi-RhooI",
-      "title": "Riggleman Says Accountability May Extend Beyond Lutnick",
-      "channel": "Bloomberg Television",
-      "published_at": "2026-12-16T23:52:09+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/E1OEi-RhooI/hqdefault.jpg",
-      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "summary": "",
-      "status": "failed",
-      "summarized_at": null,
-      "retry_count": 0
-    },
-    {
       "video_id": "IjIgmAbAdvg",
       "url": "https://www.youtube.com/watch?v=IjIgmAbAdvg",
       "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
@@ -610,19 +662,6 @@
       "summary": "ブルームバーグの番組「Deals」で2026年のM&A市場やIPO（新規株式公開）の動向が特集された。\n・2026年のウォール街のディールメイキングは、テック業界の大型再編などを背景に4.9兆ドル規模に達した。\n・ゴールドマン・サックスがAnthropicやSpaceXなどの大型IPO（新規株式公開）を支援し、米国株式・株式連動型ディールで首位となった。\n・アストラゼネカが希少な肥満症治療薬を手掛けるリズム・ファインデュカティールズを112億ドルで買収することに合意した。\n・日産タバコとアルトリアが、帝国ブランズの英国買収に向けて360億ドル以上の買収提案を行っている。",
       "status": "ok",
       "summarized_at": "2026-12-17T08:44:19+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "Aj5nd2iHiMI",
-      "url": "https://www.youtube.com/watch?v=Aj5nd2iHiMI",
-      "title": "Shrinking Number of Targets In The ‘Deals Oil Patch’",
-      "channel": "Bloomberg Television",
-      "published_at": "2026-12-16T21:48:15+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/Aj5nd2iHiMI/hqdefault.jpg",
-      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "summary": "",
-      "status": "failed",
-      "summarized_at": null,
       "retry_count": 0
     },
     {
@@ -2560,45 +2599,6 @@
       "summary": "動画の要約は以下の通りです。\n\n数学における「リーマン予想」の証明の難しさや、AIを用いた最近の解決事例などについて解説している。\n\n・リーマン予想は、素数の出現頻度などに関わる数学の未解決問題で、数学者泣かせの難問として知られる。\n・最近、AIを活用してリーマン予想を解いたとする論文がアメリカ数学学会に発表され、AIの実力が話題になっている。\n・国連改革やICC（国際刑事裁判所）などの議論の背景には、大国間の思惑が絡んでいると指摘している。\n・ネット上の発言における「単価」の違いなど、YouTuberやインフルエンサーの事情についても言及している。",
       "status": "ok",
       "summarized_at": "2026-11-21T23:00:09+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "wfLJlHOoGg4",
-      "url": "https://www.youtube.com/watch?v=wfLJlHOoGg4",
-      "title": "AI企業の勝ち組が変わる…大手テック企業を襲う「資金調達の大転換」に注目しろ【マイキー佐野 経済学 投資学】",
-      "channel": "マイキーの非道徳な社会学",
-      "published_at": "2026-11-21T10:00:16+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wfLJlHOoGg4/hqdefault.jpg",
-      "channel_id": "UCgXl5H1V4Fq4q0_gJYXR3bw",
-      "summary": "AI投資の資金調達手法において、社債から株式調達への転換点について解説した動画。\n\n・AI関連企業による社債発行の急増に対し、機関投資家や金融機関がポートフォリオの集中リスク等を理由に選別し始めている\n・金利の上昇やデータセンター建設の停止・凍結、検索広告の減速などを背景に、債券市場における貸し手の警戒感が高まっている\n・Metaは株式公募や強制転換優先株を発行するなど、大手テックの中で先陣を切って株式調達へ変化し始めている\n・CoreWeaveやNebiusなどのネオクラウド企業でも債券市場からの資金調達が難しくなり、インフラ需要と資本コストの間で課題が生じている",
-      "status": "ok",
-      "summarized_at": "2026-11-21T23:01:02+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "7hvOtDZdAH4",
-      "url": "https://www.youtube.com/watch?v=7hvOtDZdAH4",
-      "title": "How WWE Closed Its $5 Billion Netflix Deal",
-      "channel": "Bloomberg Originals",
-      "published_at": "2026-11-20T21:00:03+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/7hvOtDZdAH4/hqdefault.jpg",
-      "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
-      "summary": "WWEとNetflixによる50億ドル規模の大型契約の背景や、ビジネス戦略についての対談。\n\n・WWEは、年間52週にわたるプロレス番組の配信を提供し、アド・サポート型（広告付き）ビジネスへの参入を進めるNetflixの広告需要に合致した。\n・Netflix側との交渉は迅速に進められ、クリスマス前には契約がまとまった。\n・コンテンツの配信において、メッセージをシンプルにすることがビジネスの鍵であると語られている。\n・WWEは6億人のソーシャルメディアフォロワーを活用し、レスラー自身が視聴者に動画で操作方法を直接呼びかけることで、コンテンツの拡散を促進した。",
-      "status": "ok",
-      "summarized_at": "2026-11-21T08:32:32+09:00",
-      "retry_count": 0
-    },
-    {
-      "video_id": "uXw1L12PKa8",
-      "url": "https://www.youtube.com/watch?v=uXw1L12PKa8",
-      "title": "On the Set of ‘Emily in Paris’ With Lily Collins",
-      "channel": "Bloomberg Originals",
-      "published_at": "2026-11-20T17:00:40+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/uXw1L12PKa8/hqdefault.jpg",
-      "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
-      "summary": "ドラマ「エミリー、パリへ行く」の撮影現場の裏側と、クリエイターのダレン・スター氏へのインタビュー。\n・エミリー役のリリー・コリンズと、エミリーの上司役を務めるエミリー・チャンが、撮影セットの精巧さや最終シーンの撮影について語っている。\n・エミリー役のリリー・コリンズは、共演者アシュリー・パークとの感情的なシーンの撮影エピソードを振り返っている。\n・製作総指揮のダレン・スター氏は、予想外の大ヒットとなったことへの驚きを語っている。\n・ダレン・スター氏は、テレビの視聴スタイルの変化、特に一挙配信（ビンジウォッチング）が自身の作品作りや視聴者に与えた影響について言及している。",
-      "status": "ok",
-      "summarized_at": "2026-11-21T08:33:25+09:00",
       "retry_count": 0
     }
   ]
